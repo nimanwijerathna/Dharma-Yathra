@@ -1,49 +1,15 @@
-MDY — Design System
+# MDY — Design System
 
-⚠️ Proprietary Design System — Not Open Source
+Visual design assets, UI specifications, and layout guidelines for the Dharma Yathra Dashboard, maintained by **Mahamegha Dharmayathra (PVT) LTD**.
 
-This repository contains visual design assets only, including UI components, layouts, styles, and design specifications (collectively, the “Design System”).
+*Note: This repository contains static showcase assets only and does not include production code or backend logic.*
 
-No functional application logic, backend systems, or production code are included.
+## Licensing & Usage
 
-All materials are the exclusive property of Mahamegha Dharmayathra (PVT) LTD.
+This is a **proprietary design system** — all rights reserved. 
 
-🚫 License & Usage
+This repository is made public strictly for viewing and showcase purposes. No license is granted to copy, modify, redistribute, or use these designs in personal, client, or commercial projects without prior written agreement.
 
-This project is NOT open source.
-
-No rights are granted to use, copy, reproduce, modify, or distribute any part of this Design System without prior written permission from Mahamegha Dharmayathra (PVT) LTD.
-
-This repository is provided for viewing purposes only.
-
-⛔ Restrictions
-
-Without explicit written authorization, you may NOT:
-
-Use the design system in any project (personal or commercial)
-Copy or replicate UI/UX designs, layouts, or styles
-Modify or create derivative designs based on this system
-Distribute, publish, or showcase these assets elsewhere
-Use any part of the design for client or commercial work
-💼 Commercial Licensing
-
-Any commercial or production use requires a separate paid license agreement issued by:
-
-Niman Wijerathna
-Mahamegha Dharmayathra (PVT) LTD
-⚖️ Legal Notice
-
-All designs are protected under applicable intellectual property and copyright laws.
-
-Unauthorized use, imitation, or reproduction may result in legal action under Sri Lankan and international laws.
-
-📩 Contact
-
-For permissions, licensing, or inquiries:
-
-📧 nimanwijerathna@gmail.com
-
-🔒 Important Note
-
-🚨 This repository is publicly accessible for showcase purposes only.
-No usage rights are granted under any circumstances without written permission.
+For commercial licensing or inquiries, please contact:
+* **Niman Wijerathna** — nimanwijerathna@gmail.com
+* © 2026 Mahamegha Dharmayathra (PVT) LTD
