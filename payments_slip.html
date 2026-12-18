@@ -15,8 +15,7 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 
-    <link rel="icon" type="image/x-icon"
-        href="https://mahameghadharmayathra.lk/wp-content/uploads/2023/05/MahameghaDharmayathraLogo.png">
+    <link rel="icon" type="image/x-icon" href="https://mahameghadharmayathra.lk/resources/mahamegha-logo.png">
 
     <script id="tailwind-config">
         tailwind.config = {
@@ -60,103 +59,116 @@
             </div>
 
             <div id="receipt"
-                class="max-w-3xl mx-auto bg-white rounded-xl p-10 border border-slate-200 shadow-xl ring-1 ring-black/5 relative">
+                class="relative mx-auto max-w-3xl overflow-hidden rounded-xl border border-slate-200 bg-white shadow-xl ring-1 ring-black/5">
 
-                <div class="absolute top-0 left-0 w-full h-3 bg-gray-600 rounded-t-xl"></div>
+                <!-- Accent bar -->
+                <div class="h-2 w-full bg-slate-700"></div>
 
-                <table class="w-full mb-3">
-                    <tr>
-                        <td class="align-middle">
-                            <table>
-                                <div class="flex items-center py-8 border-b border-gray-100">
-                                    <h1 class="text-xl font-bold tracking-tight text-gray-900 uppercase">
-                                        Payment Slip
-                                    </h1>
-                                </div>
-                            </table>
-                        </td>
-                        <td class="text-right align-middle border-b border-gray-100 py-4">
-                            <div class="flex items-center justify-end gap-4">
-                                <div class="text-xs text-gray-600">
-                                    <p>Date: <span id="current-dateYYYY-MM-DD" class="font-bold text-gray-900"></span>
-                                    </p>
-                                    <p class="mt-1">Slip No: <span class="font-bold text-gray-900">20260403027</span>
-                                    </p>
-                                </div>
+                <div class="px-6 py-8 sm:px-10 sm:py-10">
 
-                                <div class="flex flex-col items-center border-l pl-2 border-gray-200">
-                                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=20260403027 - FEB2-027 - Yapa Mudiyanselage Wasana Lakprabha"
-                                        class="w-12 h-12 p-0.5 bg-white" alt="Scan to Verify">
-                                    <p class="text-[7px] text-gray-400 mt-1 uppercase tracking-tighter font-semibold">
-                                        Scan to Verify
-                                    </p>
-                                </div>
-                            </div>
-                        </td>
-                    </tr>
-                </table>
+                    <!-- Letterhead -->
+                    <header class="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-center">
+                        <div class="flex items-center gap-3">
+                            <img src="https://mahameghadharmayathra.lk/resources/mahamegha-logo.png"
+                                alt="Mahamegha Dharmayathra logo" class="h-12 w-12 object-contain">
+                            <h1 class="text-base font-bold uppercase leading-tight tracking-wide text-slate-900">
+                                Mahamegha<br>Dharmayathra
+                            </h1>
+                        </div>
 
-                <table class="w-full mb-6 border border-gray-200 rounded overflow-hidden">
-                    <tr class="bg-gray-50">
-                        <td colspan="2" class="px-4 py-2 text-sm font-semibold text-gray-700">Follower Details</td>
-                    </tr>
-                    <tr class="bg-gray-50/50">
-                        <td class="px-4 py-2 text-xs text-gray-500">Reg No</td>
-                        <td class="px-4 py-2 text-sm text-gray-800 font-medium">FEB2 - 027</td>
-                    </tr>
-                    <tr>
-                        <td class="px-4 py-2 text-xs text-gray-500 w-1/3">Full Name</td>
-                        <td class="px-4 py-2 text-sm text-gray-800 font-medium">Yapa Mudiyanselage Wasana Lakprabha</td>
-                    </tr>
-                    <tr>
-                        <td class="px-4 py-2 text-xs text-gray-500">Mobile</td>
-                        <td class="px-4 py-2 text-sm text-gray-800 font-medium">0701112222</td>
-                    </tr>
-                </table>
+                        <dl
+                            class="grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 text-[11px] leading-relaxed text-slate-600">
+                            <dt class="font-semibold uppercase tracking-wide text-slate-400">Address</dt>
+                            <dd>228/1, New Kandy Road, Pittugala, Malabe</dd>
+                            <dt class="font-semibold uppercase tracking-wide text-slate-400">Email</dt>
+                            <dd>dharmayathra@mahamegha.lk</dd>
+                            <dt class="font-semibold uppercase tracking-wide text-slate-400">Contact</dt>
+                            <dd>+94 71 931 7000 / +94 71 645 7000</dd>
+                        </dl>
+                    </header>
 
-                <table class="w-full mb-6 border border-gray-200 rounded overflow-hidden">
-                    <tr class="bg-gray-50">
-                        <th class="px-4 py-2 text-left text-xs font-semibold text-gray-600 uppercase tracking-wide">
-                            Description</th>
-                        <th class="px-4 py-2 text-right text-xs font-semibold text-gray-600 uppercase tracking-wide">
-                            Amount</th>
-                    </tr>
-                    <tr>
-                        <td class="px-4 py-3 text-sm text-gray-700">2026 February 02 - Journey Fee</td>
-                        <td class="px-4 py-3 text-sm text-gray-900 text-right font-medium">LKR 275,000.00</td>
-                    </tr>
-                    <tr class="bg-gray-100">
-                        <td class="px-4 py-3 text-sm font-semibold text-gray-800">Total</td>
-                        <td class="px-4 py-3 text-right text-base font-bold text-gray-900">LKR 275,000.00</td>
-                    </tr>
-                </table>
-
-                <div class="text-center text-xs text-gray-500 leading-relaxed font-semibold">
-                    <p>Thank you for your contribution to Mahamegha Dharmayathra!</p>
-                </div>
-
-                <div class="w-full mt-8">
+                    <!-- Title, slip meta and QR -->
                     <div
-                        class="flex flex-col md:flex-row justify-between items-start gap-4 border-t border-gray-100 pt-4">
+                        class="mt-8 flex flex-col gap-5 border-y border-slate-200 py-6 sm:flex-row sm:items-center sm:justify-between">
+                        <h2 class="text-2xl font-bold uppercase tracking-wider text-slate-900">Payment Slip</h2>
 
-                        <div class="text-left text-[11px] text-gray-500 leading-relaxed">
-                            <p class="text-sm font-semibold text-gray-700">Contact Details</p>
-                            <p class="mt-1">Address: 228/1, New Kandy Road, Pittugala, Malabe</p>
-                            <p class="mt-1">Email: dharmayathra@mahamegha.lk</p>
-                            <p class="mt-1">Contact: +94 71 931 7000 / +94 71 645 7000</p>
-                        </div>
-                        <div class="flex flex-col items-center justify-center space-y-4">
-                            <div class="text-center">
-                                <img src="https://mahameghadharmayathra.lk/wp-content/uploads/2023/05/MahameghaDharmayathraLogo.png"
-                                    class="h-10 w-10 object-contain mx-auto">
+                        <div class="flex items-center gap-5">
+                            <dl class="text-xs">
+                                <div class="flex items-baseline justify-between gap-6">
+                                    <dt class="text-slate-500">Date</dt>
+                                    <dd><span id="current-dateYYYY-MM-DD" class="font-semibold text-slate-900"></span>
+                                    </dd>
+                                </div>
+                                <div class="mt-1.5 flex items-baseline justify-between gap-6">
+                                    <dt class="text-slate-500">Slip No</dt>
+                                    <dd class="tnum font-semibold text-slate-900">20261218</dd>
+                                </div>
+                            </dl>
 
-                                <h1 class="text-sm font-bold text-gray-900 leading-tight mt-2 uppercase tracking-tight">
-                                    Mahamegha<br>Dharmayathra
-                                </h1>
+                            <div class="flex flex-col items-center border-l border-slate-200 pl-5">
+                                <img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=20261218%20-%20FEB2-027%20-%20User1"
+                                    class="h-16 w-16 rounded bg-white p-0.5" alt="QR code: scan to verify">
+                                <p class="mt-1 text-[8px] font-semibold uppercase tracking-wider text-slate-400">Scan to
+                                    verify</p>
                             </div>
                         </div>
-
                     </div>
+
+                    <!-- Follower details -->
+                    <section class="mt-6">
+                        <h3 class="text-[11px] font-semibold uppercase tracking-wider text-slate-500">Follower Details
+                        </h3>
+                        <dl
+                            class="mt-2 grid grid-cols-1 divide-y divide-slate-100 overflow-hidden rounded-lg border border-slate-200 bg-slate-50/60 text-sm sm:grid-cols-3 sm:divide-x sm:divide-y-0">
+                            <div class="px-4 py-3">
+                                <dt class="text-[11px] uppercase tracking-wide text-slate-500">Reg No</dt>
+                                <dd class="mt-0.5 font-semibold text-slate-900">FEB1 - 001</dd>
+                            </div>
+                            <div class="px-4 py-3">
+                                <dt class="text-[11px] uppercase tracking-wide text-slate-500">Full Name</dt>
+                                <dd class="mt-0.5 font-semibold text-slate-900">User1</dd>
+                            </div>
+                            <div class="px-4 py-3">
+                                <dt class="text-[11px] uppercase tracking-wide text-slate-500">Mobile</dt>
+                                <dd class="tnum mt-0.5 font-semibold text-slate-900">071 234 5678</dd>
+                            </div>
+                        </dl>
+                    </section>
+
+                    <!-- Charges -->
+                    <section class="mt-6">
+                        <table class="w-full overflow-hidden rounded-lg border border-slate-200 text-sm">
+                            <thead>
+                                <tr class="bg-slate-100 text-xs uppercase tracking-wide text-slate-600">
+                                    <th scope="col" class="px-4 py-2.5 text-left font-semibold">Description</th>
+                                    <th scope="col" class="px-4 py-2.5 text-right font-semibold">Amount</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-t border-slate-200">
+                                    <td class="px-4 py-4 text-slate-700">2027 February 01 - Journey Fee</td>
+                                    <td class="tnum whitespace-nowrap px-4 py-4 text-right font-medium text-slate-900">
+                                        LKR 275,000.00</td>
+                                </tr>
+                            </tbody>
+                            <tfoot>
+                                <tr class="border-t-2 border-slate-700 bg-slate-50">
+                                    <th scope="row"
+                                        class="px-4 py-3.5 text-left text-sm font-semibold uppercase tracking-wide text-slate-800">
+                                        Total</th>
+                                    <td
+                                        class="tnum whitespace-nowrap px-4 py-3.5 text-right text-lg font-bold text-slate-900">
+                                        LKR 275,000.00</td>
+                                </tr>
+                            </tfoot>
+                        </table>
+                    </section>
+
+                    <!-- Footer -->
+                    <footer
+                        class="mt-8 border-t border-slate-200 pt-5 text-center text-xs font-medium leading-relaxed text-slate-500">
+                        Thank you for your contribution to Mahamegha Dharmayathra!
+                    </footer>
                 </div>
             </div>
         </main>
